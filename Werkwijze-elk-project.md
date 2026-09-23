@@ -5,4 +5,6 @@
 5. Werk iteratief en met het product lifecycle, dus test het en vraag feedback
 6. Verwerk en trail en error tot het af is, thats it.
 
+En constant vragen aan docenten (Fuck de squad), constant abuse ervan gebruiken. 
+
 Github, Figma, FDND Programma, VSCodium
