@@ -7,4 +7,4 @@
 
 En constant vragen aan docenten (Fuck de squad), constant abuse ervan gebruiken. 
 
-Github, Figma, FDND Programma, VSCodium, Internet
+Github, Figma, FDND Programma, Codepen.IO---> VSCodium, Internet.
