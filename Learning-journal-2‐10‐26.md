@@ -1,0 +1,3 @@
+Ik heb geleerd dat je 10 verschillende soorten manieren hebt om iets te kunnen doen, en je niet bij alles grid of een specifieke layout mode moet gebruiken.
+
+Ik gebruik meestal flexbox en flow layout, ik wil graag meer grid leren, flexbox beheersen. Mijn feedback was dat de css er goed uitzag alleen mobile kan wat beter, en mijn media quary gebruikt max width terwijl min width wat beter zal zijn voor mobile.
