@@ -1,0 +1,3 @@
+- Ik wil mij verdiepen in custom properties, & selector in CSS, en wat primary colors, inherance colors zijn
+- Ik had andere teams een uitegbreide stylesheet gezien, we moeten gewoon meer maken
+- Ik ga vandaag mijn team assignen en opdrachten en feedback assignen aan mijn team
